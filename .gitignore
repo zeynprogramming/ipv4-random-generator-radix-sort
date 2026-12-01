@@ -1,0 +1,9 @@
+# Generated data files
+*.bin
+all-ipv4.txt
+all-ipv4-sorted.txt
+sort-temp/
+
+# Node.js
+node_modules/
+npm-debug.log*
